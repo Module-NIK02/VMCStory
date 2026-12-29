@@ -1,0 +1,12 @@
+name: RiftsEvent
+version: 1.0.0
+main: dev.rifts.RiftsPlugin
+api-version: '26.2'
+commands:
+  rift:
+    description: Ивент разломов
+    usage: /rift <act1|act2|add|breach|final|portal|home|status|stop>
+    permission: rift.admin
+permissions:
+  rift.admin: { default: op }
+  rift.build: { default: false }

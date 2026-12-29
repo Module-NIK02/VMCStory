@@ -1,0 +1,17 @@
+world: world            # основной мир
+reflection-world: reflection
+ambient-rifts: 15       # разломов в акте 2
+ambient-radius: 1500
+breach-radius: 1000
+stay-seconds: 60        # сколько стоять в разломе до "отражения"
+gray-after-seconds: 300 # когда разлом начнёт сереть (плюс случайно до того же)
+explode-after-seconds: 300  # сколько есть на разбитие серого
+rift-hits: 25
+beacon-hits: 60
+beacon-distance: 40
+crater-radius: 20
+huge-blind-radius: 3000
+huge-wither-radius: 30
+portal-delay-hours: 24
+erits: 30
+eritons: 12
